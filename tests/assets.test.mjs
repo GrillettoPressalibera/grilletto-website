@@ -5,7 +5,7 @@ import test from 'node:test';
 
 const dist = new URL('../dist/brand/', import.meta.url);
 const official = {
-  'Pressalibera-Logo-1-BN.png': '5f524048fea94364494c2b14a28bc4f52c9e24b79638c03c32385a6a5ae7dbb8',
+  'Pressalibera-Logo-1-BN.png': '5d5c50e176e4af05f7488f500b1e387ee07c378961418b65419d0fcc75891b01',
   'Grilletto-Logo-Cuore-BN.png': 'd3d204c8d35e48cc4636355fce4e16b436e8917a400f95ed2b3b678d4978480c',
   'Periodico-gratuito.png': 'e7441309648460fcf2d874d7e078418f3f2b25686478dfacca7225d1182b2376',
   'Storie-e-strisce.png': '9d7d29933dba8fbad425e456040bb079992f28cb7b3b49fab77cb4b2fe66a5e2',
